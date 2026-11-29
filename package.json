@@ -1,0 +1,23 @@
+{
+  "name": "tailports",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GNOME Shell extension: share local ports over Tailscale, or bring a peer's ports to localhost.",
+  "type": "module",
+  "scripts": {
+    "test": "vp test run",
+    "check": "vp check",
+    "build": "vp run build:ext",
+    "ready": "vp check && vp test run && vp run build"
+  },
+  "devDependencies": {
+    "@girs/gjs": "^5.6.0",
+    "@girs/gnome-shell": "^51.0.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite-plus": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

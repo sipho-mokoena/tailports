@@ -1,0 +1,8 @@
+{
+  "uuid": "tailports@sipho-mokoena",
+  "name": "Tailports",
+  "description": "Share local ports over Tailscale, or bring another machine's ports to localhost, from the top bar.",
+  "shell-version": ["46", "50"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}

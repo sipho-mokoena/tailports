@@ -1,0 +1,14 @@
+.tailports-entry {
+  width: 20em;
+}
+.tailports-scroll {
+  max-height: 26em;
+}
+.tailports-badge {
+  font-size: 0.8em;
+  font-weight: bold;
+  margin-left: 2px;
+}
+.tailports-hint {
+  font-style: italic;
+}
